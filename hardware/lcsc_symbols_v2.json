@@ -1,0 +1,810 @@
+{
+  "C165948": {
+    "dataStr": {
+      "BBox": {
+        "height": 130.3,
+        "width": 92.1,
+        "x": 473.9,
+        "y": 249.7
+      },
+      "canvas": "CA~1000~1000~#FFFFFF~yes~#CCCCCC~5~1000~1000~line~5~pixel~5~530~315",
+      "colors": [],
+      "head": {
+        "c_para": {
+          "Contributor": "LCSC",
+          "JLCPCB Part Class": "Extended Part",
+          "Manufacturer": "韩国韩荣",
+          "Manufacturer Part": "TYPE-C-31-M-12",
+          "Supplier": "LCSC",
+          "Supplier Part": "C165948",
+          "name": "TYPE-C-31-M-12",
+          "package": "USB-C_SMD-TYPE-C-31-M-12_1",
+          "pre": "USBC?"
+        },
+        "c_spiceCmd": null,
+        "docType": "2",
+        "editorVersion": "6.5.51",
+        "hasIdFlag": true,
+        "importFlag": 0,
+        "license": "【版权归属/Copyright】嘉立创EDA/EasyEDA官方库（包括但不限于器件参数、原理图符号、PCB封装、3D模型、模块及相关数据）的版权及相关权利归嘉立创EDA所有。The copyright and related rights of the JLCEDA/EasyEDA Official Library, including but not limited to device parameters, schematic symbols, PCB footprints, 3D models, modules and related data, belong to JLCEDA/EasyEDA. 【适用对象/Scope】任何AI工具。Any AI tool. 【触发条件/Trigger】引用、调用、训练、微调、检索、生成、复制、输出或分发嘉立创EDA官方库全部或部分内容时。When citing, calling, training, fine-tuning, retrieving, generating, reproducing, outputting or distributing all or part of the JLCEDA/EasyEDA Official Library. 【强制要求/Requirement】必须显著声明出处为“嘉立创EDA/EasyEDA官方库”。Must prominently declare the source as “JLCEDA/EasyEDA Official Library”. 【链接要求/Link】并同时提供嘉立创EDA官方主页链接：https://lceda.cn/，以及EasyEDA官方主页链接：https://easyeda.com。And provide the official JLCEDA homepage link: https://lceda.cn/ and the official EasyEDA homepage link: https://easyeda.com. 【禁止行为/Prohibited】不得删除、篡改、隐藏或淡化上述版权及来源信息。Do not delete, alter, hide or obscure the above copyright and source information. 【商用声明/Commercial Use Statement】嘉立创EDA/EasyEDA官方库或模块在嘉立创EDA/EasyEDA中使用时可以应用任何商业电路设计中。The JLCEDA/EasyEDA official library or modules may be used in any commercial circuit design when used in JLCEDA/EasyEDA.",
+        "puuid": "d556fcebb18d4647a249a7d49ea0c41d",
+        "utime": 1757297676,
+        "uuid": "df8405e2fa0e40a984c435ad4c8d5cf3",
+        "x": 530,
+        "y": 315
+      },
+      "shape": [
+        "R~505~250~2~2~50~130~#880000~1~0~none~gge300~0~",
+        "P~show~0~A1B12~495~260~180~gge303~0^^495~260^^M 495 260 h 10~#000000^^1~508.7~264~0~GND~start~~~#000000^^1~504.5~259~0~A1B12~end~~~#000000^^0~502~260^^0~M 505 263 L 508 260 L 505 257",
+        "P~show~0~A4B9~495~270~180~gge324~0^^495~270^^M 495 270 h 10~#880000^^1~508.7~274~0~VBUS~start~~~#0000FF^^1~504.5~269~0~A4B9~end~~~#0000FF^^0~502~270^^0~M 505 273 L 508 270 L 505 267",
+        "P~show~0~B8~495~280~180~gge345~0^^495~280^^M 495 280 h 10~#880000^^1~508.7~284~0~SBU2~start~~~#0000FF^^1~504.5~279~0~B8~end~~~#0000FF^^0~502~280^^0~M 505 283 L 508 280 L 505 277",
+        "P~show~0~A5~495~290~180~gge366~0^^495~290^^M 495 290 h 10~#880000^^1~508.7~294~0~CC1~start~~~#0000FF^^1~504.5~289~0~A5~end~~~#0000FF^^0~502~290^^0~M 505 293 L 508 290 L 505 287",
+        "P~show~0~B7~495~300~180~gge387~0^^495~300^^M 495 300 h 10~#880000^^1~508.7~304~0~DN2~start~~~#0000FF^^1~504.5~299~0~B7~end~~~#0000FF^^0~502~300^^0~M 505 303 L 508 300 L 505 297",
+        "P~show~0~A6~495~310~180~gge408~0^^495~310^^M 495 310 h 10~#880000^^1~508.7~314~0~DP1~start~~~#0000FF^^1~504.5~309~0~A6~end~~~#0000FF^^0~502~310^^0~M 505 313 L 508 310 L 505 307",
+        "P~show~0~A7~495~320~180~gge429~0^^495~320^^M 495 320 h 10~#880000^^1~508.7~324~0~DN1~start~~~#0000FF^^1~504.5~319~0~A7~end~~~#0000FF^^0~502~320^^0~M 505 323 L 508 320 L 505 317",
+        "P~show~0~B6~495~330~180~gge450~0^^495~330^^M 495 330 h 10~#880000^^1~508.7~334~0~DP2~start~~~#0000FF^^1~504.5~329~0~B6~end~~~#0000FF^^0~502~330^^0~M 505 333 L 508 330 L 505 327",
+        "P~show~0~A8~495~340~180~gge471~0^^495~340^^M 495 340 h 10~#880000^^1~508.7~344~0~SBU1~start~~~#0000FF^^1~504.5~339~0~A8~end~~~#0000FF^^0~502~340^^0~M 505 343 L 508 340 L 505 337",
+        "P~show~0~B5~495~350~180~gge492~0^^495~350^^M 495 350 h 10~#880000^^1~508.7~354~0~CC2~start~~~#0000FF^^1~504.5~349~0~B5~end~~~#0000FF^^0~502~350^^0~M 505 353 L 508 350 L 505 347",
+        "P~show~0~B4A9~495~360~180~gge513~0^^495~360^^M 495 360 h 10~#880000^^1~508.7~364~0~VBUS~start~~~#0000FF^^1~504.5~359~0~B4A9~end~~~#0000FF^^0~502~360^^0~M 505 363 L 508 360 L 505 357",
+        "P~show~0~B1A12~495~370~180~gge534~0^^495~370^^M 495 370 h 10~#000000^^1~508.7~374~0~GND~start~~~#000000^^1~504.5~369~0~B1A12~end~~~#000000^^0~502~370^^0~M 505 373 L 508 370 L 505 367",
+        "P~show~0~4~565~340~~gge555~0^^565~340^^M 565 340 h -10~#880000^^1~553~343~0~EH~end~~~#0000FF^^1~555~339~0~4~start~~~#0000FF^^0~558~340^^0~M 555 337 L 552 340 L 555 343",
+        "P~show~0~3~565~350~~gge576~0^^565~350^^M 565 350 h -10~#880000^^1~553~353~0~EH~end~~~#0000FF^^1~555~349~0~3~start~~~#0000FF^^0~558~350^^0~M 555 347 L 552 350 L 555 353",
+        "P~show~0~2~565~360~~gge597~0^^565~360^^M 565 360 h -10~#880000^^1~553~363~0~EH~end~~~#0000FF^^1~555~359~0~2~start~~~#0000FF^^0~558~360^^0~M 555 357 L 552 360 L 555 363",
+        "P~show~0~1~565~370~~gge618~0^^565~370^^M 565 370 h -10~#880000^^1~553~373~0~EH~end~~~#0000FF^^1~555~369~0~1~start~~~#0000FF^^0~558~370^^0~M 555 367 L 552 370 L 555 373"
+      ]
+    },
+    "docType": 2,
+    "lcsc": {
+      "id": 177331,
+      "min": 1,
+      "number": "C165948",
+      "price": 0.3127,
+      "step": 1,
+      "stock": 3121,
+      "url": "https://lcsc.com/product-detail/USB-Type-C_Korean-Hroparts-Elec-TYPE-C-31-M-12_C165948.html"
+    },
+    "lcsc_code": "C165948",
+    "packageDetail": {
+      "title": "USB-C_SMD-TYPE-C-31-M-12_1",
+      "uuid": "d556fcebb18d4647a249a7d49ea0c41d"
+    },
+    "szlcsc": {
+      "id": 177331,
+      "image": "https://assets.lcsc.com/images/szlcsc/96x96/TYPE-C-31-M-12-Female-16P-SMD_C165948_front_10.jpg",
+      "min": 1,
+      "number": "C165948",
+      "price": 1.74,
+      "step": 1,
+      "stock": 1479,
+      "url": "http://www.szlcsc.com/product/details_177331.html"
+    },
+    "title": "TYPE-C-31-M-12",
+    "uuid": "df8405e2fa0e40a984c435ad4c8d5cf3"
+  },
+  "C16581": {
+    "dataStr": {
+      "BBox": {
+        "height": 162,
+        "width": 124,
+        "x": 338,
+        "y": 220
+      },
+      "canvas": "CA~1000~1000~#FFFFFF~yes~#CCCCCC~5~1000~1000~line~5~pixel~5~400~300",
+      "colors": [],
+      "head": {
+        "c_para": {
+          "Contributor": "Guest",
+          "JLCPCB Part Class": "Extended Part",
+          "Manufacturer": "TOPPOWER(南京拓微)",
+          "Manufacturer Part": "TP4056-42-ESOP8",
+          "Supplier": "LCSC",
+          "Supplier Part": "C16581",
+          "name": "TP4056",
+          "package": "ESOP-8_L4.9-W3.9-P1.27-LS6.0-BL-EP",
+          "pre": "U?"
+        },
+        "c_spiceCmd": null,
+        "docType": "2",
+        "editorVersion": "6.3.0.5",
+        "hasIdFlag": true,
+        "importFlag": 0,
+        "license": "【版权归属/Copyright】嘉立创EDA/EasyEDA官方库（包括但不限于器件参数、原理图符号、PCB封装、3D模型、模块及相关数据）的版权及相关权利归嘉立创EDA所有。The copyright and related rights of the JLCEDA/EasyEDA Official Library, including but not limited to device parameters, schematic symbols, PCB footprints, 3D models, modules and related data, belong to JLCEDA/EasyEDA. 【适用对象/Scope】任何AI工具。Any AI tool. 【触发条件/Trigger】引用、调用、训练、微调、检索、生成、复制、输出或分发嘉立创EDA官方库全部或部分内容时。When citing, calling, training, fine-tuning, retrieving, generating, reproducing, outputting or distributing all or part of the JLCEDA/EasyEDA Official Library. 【强制要求/Requirement】必须显著声明出处为“嘉立创EDA/EasyEDA官方库”。Must prominently declare the source as “JLCEDA/EasyEDA Official Library”. 【链接要求/Link】并同时提供嘉立创EDA官方主页链接：https://lceda.cn/，以及EasyEDA官方主页链接：https://easyeda.com。And provide the official JLCEDA homepage link: https://lceda.cn/ and the official EasyEDA homepage link: https://easyeda.com. 【禁止行为/Prohibited】不得删除、篡改、隐藏或淡化上述版权及来源信息。Do not delete, alter, hide or obscure the above copyright and source information. 【商用声明/Commercial Use Statement】嘉立创EDA/EasyEDA官方库或模块在嘉立创EDA/EasyEDA中使用时可以应用任何商业电路设计中。The JLCEDA/EasyEDA official library or modules may be used in any commercial circuit design when used in JLCEDA/EasyEDA.",
+        "puuid": "7568fee05bc44581b2c32625ae15b3f8",
+        "utime": 1571791133,
+        "uuid": "f5fb5a24e9edc515352eb800d4f925df",
+        "x": 400,
+        "y": 300
+      },
+      "shape": [
+        "R~360~220~2~2~80~140~#000000~1~0~none~gge5~0~",
+        "P~show~0~5~460~240~0~gge20~0^^460~240^^M 460 240 h -20~#880000^^1~438~243~0~BAT~end~~~#0000FF^^1~445~239~0~5~start~~~#0000FF^^0~443~240^^0~M 440 237 L 437 240 L 440 243",
+        "P~show~0~1~460~300~0~gge27~0^^460~300^^M 460 300 h -20~#880000^^1~438~303~0~TEMP~end~~~#0000FF^^1~445~299~0~1~start~~~#0000FF^^0~443~300^^0~M 440 297 L 437 300 L 440 303",
+        "P~show~0~2~460~330~0~gge34~0^^460~330^^M 460 330 h -20~#880000^^1~438~333~0~PROG~end~~~#0000FF^^1~445~329~0~2~start~~~#0000FF^^0~443~330^^0~M 440 327 L 437 330 L 440 333",
+        "P~show~0~3~400~380~270~gge41~0^^400~380^^M 400 380 v -20~#880000^^1~403~358~270~GND~start~~~#0000FF^^1~399~365~270~3~end~~~#0000FF^^0~400~363^^0~M 403 360 L 400 357 L 397 360",
+        "P~show~0~4~340~240~180~gge48~0^^340~240^^M 340 240 h 20~#880000^^1~362~243~0~VCC~start~~~#0000FF^^1~355~239~0~4~end~~~#0000FF^^0~357~240^^0~M 360 243 L 363 240 L 360 237",
+        "P~show~0~8~340~270~180~gge55~0^^340~270^^M 340 270 h 20~#880000^^1~362~273~0~CE~start~~~#0000FF^^1~355~269~0~8~end~~~#0000FF^^0~357~270^^0~M 360 273 L 363 270 L 360 267",
+        "P~show~0~7~340~300~180~gge62~0^^340~300^^M 340 300 h 20~#880000^^1~362~303~0~CHRG#~start~~~#0000FF^^1~355~299~0~7~end~~~#0000FF^^0~357~300^^0~M 360 303 L 363 300 L 360 297",
+        "P~show~0~6~340~330~180~gge69~0^^340~330^^M 340 330 h 20~#880000^^1~362~333~0~STDBY#~start~~~#0000FF^^1~355~329~0~6~end~~~#0000FF^^0~357~330^^0~M 360 333 L 363 330 L 360 327",
+        "P~show~0~9~460~275~0~gge72~0^^460~275^^M 460 275 h -20~#880000^^1~438~278~0~EP~end~~~#0000FF^^1~445~274~0~9~start~~~#0000FF^^0~443~275^^0~M 440 272 L 437 275 L 440 278"
+      ]
+    },
+    "docType": 2,
+    "lcsc": {
+      "id": 17264,
+      "min": 1,
+      "number": "C16581",
+      "price": 0.1962,
+      "step": 1,
+      "stock": 36073,
+      "url": "https://lcsc.com/product-detail/PMIC-Battery-Management_TP4056_C16581.html"
+    },
+    "lcsc_code": "C16581",
+    "packageDetail": {
+      "title": "ESOP-8_L4.9-W3.9-P1.27-LS6.0-BL-EP",
+      "uuid": "7568fee05bc44581b2c32625ae15b3f8"
+    },
+    "szlcsc": {
+      "id": 17264,
+      "image": "//image.lceda.cn/szlcsc/C16581.jpg",
+      "min": 1,
+      "number": "C16581",
+      "price": 1.16,
+      "step": 1,
+      "stock": 7806,
+      "url": "http://www.szlcsc.com/product/details_17264.html"
+    },
+    "title": "TP4056",
+    "uuid": "f5fb5a24e9edc515352eb800d4f925df"
+  },
+  "C131337": {
+    "dataStr": {
+      "BBox": {
+        "height": 40.4,
+        "width": 51.1,
+        "x": 370,
+        "y": 279.6
+      },
+      "canvas": "CA~1000~1000~#FFFFFF~yes~#CCCCCC~5~1000~1000~line~5~pixel~5~395~300",
+      "colors": [],
+      "head": {
+        "c_para": {
+          "Contributor": "LCSC",
+          "JLCPCB Part Class": "Extended Part",
+          "Manufacturer": "JST",
+          "Manufacturer Part": "B2B-PH-K-S(LF)(SN)",
+          "Supplier": "LCSC",
+          "Supplier Part": "C131337",
+          "name": "B2B-PH-K-S(LF)(SN)",
+          "package": "CONN-TH_B2B-PH-K-S",
+          "pre": "CN?"
+        },
+        "c_spiceCmd": null,
+        "docType": "2",
+        "editorVersion": "6.3.22",
+        "hasIdFlag": true,
+        "importFlag": 0,
+        "license": "【版权归属/Copyright】嘉立创EDA/EasyEDA官方库（包括但不限于器件参数、原理图符号、PCB封装、3D模型、模块及相关数据）的版权及相关权利归嘉立创EDA所有。The copyright and related rights of the JLCEDA/EasyEDA Official Library, including but not limited to device parameters, schematic symbols, PCB footprints, 3D models, modules and related data, belong to JLCEDA/EasyEDA. 【适用对象/Scope】任何AI工具。Any AI tool. 【触发条件/Trigger】引用、调用、训练、微调、检索、生成、复制、输出或分发嘉立创EDA官方库全部或部分内容时。When citing, calling, training, fine-tuning, retrieving, generating, reproducing, outputting or distributing all or part of the JLCEDA/EasyEDA Official Library. 【强制要求/Requirement】必须显著声明出处为“嘉立创EDA/EasyEDA官方库”。Must prominently declare the source as “JLCEDA/EasyEDA Official Library”. 【链接要求/Link】并同时提供嘉立创EDA官方主页链接：https://lceda.cn/，以及EasyEDA官方主页链接：https://easyeda.com。And provide the official JLCEDA homepage link: https://lceda.cn/ and the official EasyEDA homepage link: https://easyeda.com. 【禁止行为/Prohibited】不得删除、篡改、隐藏或淡化上述版权及来源信息。Do not delete, alter, hide or obscure the above copyright and source information. 【商用声明/Commercial Use Statement】嘉立创EDA/EasyEDA官方库或模块在嘉立创EDA/EasyEDA中使用时可以应用任何商业电路设计中。The JLCEDA/EasyEDA official library or modules may be used in any commercial circuit design when used in JLCEDA/EasyEDA.",
+        "puuid": "685bd04c33df492ab1ad332fe461c196",
+        "utime": 1581234704,
+        "uuid": "4363dc679f85409d8170eaa85095a946",
+        "x": 395,
+        "y": 300
+      },
+      "shape": [
+        "R~370~280~~~30~40~#880000~1~0~#EFEFEF~gge3~0~",
+        "P~show~1~1~420~290~0~gge4~0^^420~290^^M 420 290 h -20~#000000^^1~395~293~0~1~end~~~#000000^^1~405~289~0~1~start~~~#000000^^0~403~290^^0~M 400 287 L 397 290 L 400 293",
+        "P~show~1~2~420~310~0~gge11~0^^420~310^^M 420 310 h -20~#000000^^1~395~313~0~2~end~~~#000000^^1~405~309~0~2~start~~~#000000^^0~403~310^^0~M 400 307 L 397 310 L 400 313"
+      ]
+    },
+    "docType": 2,
+    "lcsc": {
+      "id": 142630,
+      "min": 1,
+      "number": "C131337",
+      "price": 0.2401,
+      "step": 1,
+      "stock": 0,
+      "url": "https://lcsc.com/product-detail/PH-Connectors_JST_B2B-PH-K-S-LF-SN_B2B-PH-K-S-LF-SN_C131337.html"
+    },
+    "lcsc_code": "C131337",
+    "packageDetail": {
+      "title": "CONN-TH_B2B-PH-K-S",
+      "uuid": "685bd04c33df492ab1ad332fe461c196"
+    },
+    "szlcsc": {
+      "id": 142630,
+      "image": "https://assets.lcsc.com/images/szlcsc/96x96/B2B-PH-K-S-LF-SN_C131337_front_10.jpg",
+      "min": 20,
+      "number": "C131337",
+      "price": 0.1755,
+      "step": 1,
+      "stock": 62480,
+      "url": "http://www.szlcsc.com/product/details_142630.html"
+    },
+    "title": "B2B-PH-K-S(LF)(SN)",
+    "uuid": "4363dc679f85409d8170eaa85095a946"
+  },
+  "C8598": {
+    "dataStr": {
+      "BBox": {
+        "height": 16,
+        "width": 42,
+        "x": -21,
+        "y": -7
+      },
+      "canvas": "CA~1000~1000~#FFFFFF~yes~#CCCCCC~5~1000~1000~line~1~pixel~1~0~0",
+      "colors": [],
+      "head": {
+        "c_para": {
+          "JLCPCB Part Class": "Basic Part",
+          "Manufacturer": "CJ(江苏长电/长晶)",
+          "Manufacturer Part": "B5819W SL",
+          "Supplier": "LCSC",
+          "Supplier Part": "C8598",
+          "name": "B5819W_C8598",
+          "package": "SOD-123_L2.7-W1.6-LS3.7-RD-1",
+          "pre": "D?"
+        },
+        "c_spiceCmd": null,
+        "docType": "2",
+        "editorVersion": "6.4.25",
+        "hasIdFlag": true,
+        "importFlag": 0,
+        "license": "【版权归属/Copyright】嘉立创EDA/EasyEDA官方库（包括但不限于器件参数、原理图符号、PCB封装、3D模型、模块及相关数据）的版权及相关权利归嘉立创EDA所有。The copyright and related rights of the JLCEDA/EasyEDA Official Library, including but not limited to device parameters, schematic symbols, PCB footprints, 3D models, modules and related data, belong to JLCEDA/EasyEDA. 【适用对象/Scope】任何AI工具。Any AI tool. 【触发条件/Trigger】引用、调用、训练、微调、检索、生成、复制、输出或分发嘉立创EDA官方库全部或部分内容时。When citing, calling, training, fine-tuning, retrieving, generating, reproducing, outputting or distributing all or part of the JLCEDA/EasyEDA Official Library. 【强制要求/Requirement】必须显著声明出处为“嘉立创EDA/EasyEDA官方库”。Must prominently declare the source as “JLCEDA/EasyEDA Official Library”. 【链接要求/Link】并同时提供嘉立创EDA官方主页链接：https://lceda.cn/，以及EasyEDA官方主页链接：https://easyeda.com。And provide the official JLCEDA homepage link: https://lceda.cn/ and the official EasyEDA homepage link: https://easyeda.com. 【禁止行为/Prohibited】不得删除、篡改、隐藏或淡化上述版权及来源信息。Do not delete, alter, hide or obscure the above copyright and source information. 【商用声明/Commercial Use Statement】嘉立创EDA/EasyEDA官方库或模块在嘉立创EDA/EasyEDA中使用时可以应用任何商业电路设计中。The JLCEDA/EasyEDA official library or modules may be used in any commercial circuit design when used in JLCEDA/EasyEDA.",
+        "puuid": "bbf2d74717914929b5e52e3caa0392b2",
+        "utime": 1632965135,
+        "uuid": "e9e3af65fc87eef7d9725f81b11737ae",
+        "x": 0,
+        "y": 0
+      },
+      "shape": [
+        "PL~-2 7 -2 9 -5 9 -5 -4 -5 -7 -8 -7 -8 -5~#880000~1~0~none~gge26~0",
+        "P~show~0~1~-20~0~180~gge27~0^^-20~0^^M -20 0 h 15~#880000^^0~-2~3~0~-~start~~~#0000FF^^0~-11~-1~0~1~end~~~#0000FF^^0~-8~0^^0~M -5 3 L -2 0 L -5 -3",
+        "P~show~0~2~20~0~0~gge34~0^^20~0^^M 20 0 h -15~#880000^^0~2~3~0~+~end~~~#0000FF^^0~11~-1~0~2~start~~~#0000FF^^0~8~0^^0~M 5 -3 L 2 0 L 5 3",
+        "PT~M 5 -6 L -5 0 L 5 6 Z~#880000~1~0~#880000~gge41~0~"
+      ]
+    },
+    "docType": 2,
+    "lcsc": {
+      "id": 9093,
+      "min": 10,
+      "number": "C8598",
+      "price": 0.0304,
+      "step": 10,
+      "stock": 125124,
+      "url": "https://lcsc.com/product-detail/Schottky-Barrier-Diodes-SBD_B5819W-SL_C8598.html"
+    },
+    "lcsc_code": "C8598",
+    "packageDetail": {
+      "title": "SOD-123_L2.7-W1.6-LS3.7-RD-1",
+      "uuid": "bbf2d74717914929b5e52e3caa0392b2"
+    },
+    "szlcsc": {
+      "id": 9093,
+      "image": "//image.lceda.cn/szlcsc/C8598.jpg",
+      "min": 10,
+      "number": "C8598",
+      "price": 0.207285,
+      "step": 10,
+      "stock": 334200,
+      "url": "http://www.szlcsc.com/product/details_9093.html"
+    },
+    "title": "B5819W_C8598",
+    "uuid": "e9e3af65fc87eef7d9725f81b11737ae"
+  },
+  "C15127": {
+    "dataStr": {
+      "BBox": {
+        "height": 42,
+        "width": 44,
+        "x": -31,
+        "y": -21
+      },
+      "canvas": "CA~1000~1000~#FFFFFF~yes~#000000~5~1000~1000~line~5~pixel~5~-10~0",
+      "colors": [],
+      "head": {
+        "c_para": {
+          "JLCPCB Part Class": "Basic Part",
+          "Manufacturer": "AOS",
+          "Manufacturer Part": "AO3401A",
+          "Supplier": "LCSC",
+          "Supplier Part": "C15127",
+          "name": "AO3401A",
+          "package": "SOT-23_L2.9-W1.3-P1.90-LS2.4-BR",
+          "pre": "Q?"
+        },
+        "c_spiceCmd": null,
+        "docType": "2",
+        "editorVersion": "6.3.7",
+        "hasIdFlag": true,
+        "importFlag": 0,
+        "license": "【版权归属/Copyright】嘉立创EDA/EasyEDA官方库（包括但不限于器件参数、原理图符号、PCB封装、3D模型、模块及相关数据）的版权及相关权利归嘉立创EDA所有。The copyright and related rights of the JLCEDA/EasyEDA Official Library, including but not limited to device parameters, schematic symbols, PCB footprints, 3D models, modules and related data, belong to JLCEDA/EasyEDA. 【适用对象/Scope】任何AI工具。Any AI tool. 【触发条件/Trigger】引用、调用、训练、微调、检索、生成、复制、输出或分发嘉立创EDA官方库全部或部分内容时。When citing, calling, training, fine-tuning, retrieving, generating, reproducing, outputting or distributing all or part of the JLCEDA/EasyEDA Official Library. 【强制要求/Requirement】必须显著声明出处为“嘉立创EDA/EasyEDA官方库”。Must prominently declare the source as “JLCEDA/EasyEDA Official Library”. 【链接要求/Link】并同时提供嘉立创EDA官方主页链接：https://lceda.cn/，以及EasyEDA官方主页链接：https://easyeda.com。And provide the official JLCEDA homepage link: https://lceda.cn/ and the official EasyEDA homepage link: https://easyeda.com. 【禁止行为/Prohibited】不得删除、篡改、隐藏或淡化上述版权及来源信息。Do not delete, alter, hide or obscure the above copyright and source information. 【商用声明/Commercial Use Statement】嘉立创EDA/EasyEDA官方库或模块在嘉立创EDA/EasyEDA中使用时可以应用任何商业电路设计中。The JLCEDA/EasyEDA official library or modules may be used in any commercial circuit design when used in JLCEDA/EasyEDA.",
+        "puuid": "2a819e02584e46aea9f04b619de61270",
+        "utime": 1573180154,
+        "uuid": "47d98c9c68d6170a5582756e1844827b",
+        "x": -10,
+        "y": 0
+      },
+      "shape": [
+        "PG~0 0 -6 -2 -6 2~#880000~1~0~#880000~gge37~0",
+        "PG~10 2 13 -3 7 -3~#880000~1~0~#880000~gge38~0",
+        "PL~0 10 10 10 10 2~#880000~1~0~none~gge39~0",
+        "PL~0 -7 0 -10 10 -10 10 -3~#880000~1~0~none~gge40~0",
+        "PL~0 -7 -10 -7~#880000~1~0~none~gge41~0",
+        "PL~-10 0 0 0 0 10~#880000~1~0~none~gge42~0",
+        "PL~0 7 -10 7~#880000~1~0~none~gge43~0",
+        "PL~-12 -9 -12 9~#880000~1~0~none~gge44~0",
+        "PL~-10 -5 -10 -9~#880000~1~0~none~gge45~0",
+        "PL~-10 2 -10 -2~#880000~1~0~none~gge46~0",
+        "PL~-10 9 -10 5~#880000~1~0~none~gge47~0",
+        "PL~-20 0 -12 0~#880000~1~0~none~gge48~0",
+        "PL~13 2 12 2 8 2 7 2~#880000~1~0~none~gge49~0",
+        "P~show~0~3~0~-20~90~gge50~0^^0~-20^^M 0 -20 v 10~#880000^^0~3~-7~270~D~end~~~#0000FF^^0~-1~-11~270~3~start~~~#0000FF^^0~0~-13^^0~M -3 -10 L 0 -7 L 3 -10",
+        "P~show~0~1~-30~0~180~gge57~0^^-30~0^^M -30 0 h 10~#880000^^0~-17~3~0~G~start~~~#0000FF^^0~-21~-1~0~1~end~~~#0000FF^^0~-23~0^^0~M -20 3 L -17 0 L -20 -3",
+        "P~show~0~2~0~20~270~gge64~0^^0~20^^M 0 20 v -10~#880000^^0~3~7~270~S~start~~~#0000FF^^0~-1~11~270~2~end~~~#0000FF^^0~0~13^^0~M 3 10 L 0 7 L -3 10"
+      ]
+    },
+    "docType": 2,
+    "lcsc": {
+      "id": 15801,
+      "min": 5,
+      "number": "C15127",
+      "price": 0.0646,
+      "step": 5,
+      "stock": 300269,
+      "url": "https://lcsc.com/product-detail/MOSFET_AOS_AO3401A_AO3401A_C15127.html"
+    },
+    "lcsc_code": "C15127",
+    "packageDetail": {
+      "title": "SOT-23_L2.9-W1.3-P1.90-LS2.4-BR",
+      "uuid": "2a819e02584e46aea9f04b619de61270"
+    },
+    "szlcsc": {
+      "id": 15801,
+      "image": "//image.lceda.cn/szlcsc/C15127.jpg",
+      "min": 5,
+      "number": "C15127",
+      "price": 0.451174,
+      "step": 5,
+      "stock": 0,
+      "url": "http://www.szlcsc.com/product/details_15801.html"
+    },
+    "title": "AO3401A",
+    "uuid": "47d98c9c68d6170a5582756e1844827b"
+  },
+  "C431540": {
+    "dataStr": {
+      "BBox": {
+        "height": 51,
+        "width": 81.4,
+        "x": 369.6,
+        "y": 269
+      },
+      "canvas": "CA~1000~1000~#FFFFFF~yes~#CCCCCC~10~1000~1000~line~10~pixel~5~400~300",
+      "colors": [],
+      "head": {
+        "c_para": {
+          "Contributor": "LCSC",
+          "JLCPCB Part Class": "Extended Part",
+          "Manufacturer": "SHOU HAN(首韩)",
+          "Manufacturer Part": "MSK12C02",
+          "Supplier": "LCSC",
+          "Supplier Part": "C431540",
+          "name": "MSK12C02",
+          "package": "SW-TH_MSK12C02",
+          "pre": "SW?"
+        },
+        "c_spiceCmd": null,
+        "docType": "2",
+        "editorVersion": "6.5.29",
+        "hasIdFlag": true,
+        "importFlag": 0,
+        "license": "【版权归属/Copyright】嘉立创EDA/EasyEDA官方库（包括但不限于器件参数、原理图符号、PCB封装、3D模型、模块及相关数据）的版权及相关权利归嘉立创EDA所有。The copyright and related rights of the JLCEDA/EasyEDA Official Library, including but not limited to device parameters, schematic symbols, PCB footprints, 3D models, modules and related data, belong to JLCEDA/EasyEDA. 【适用对象/Scope】任何AI工具。Any AI tool. 【触发条件/Trigger】引用、调用、训练、微调、检索、生成、复制、输出或分发嘉立创EDA官方库全部或部分内容时。When citing, calling, training, fine-tuning, retrieving, generating, reproducing, outputting or distributing all or part of the JLCEDA/EasyEDA Official Library. 【强制要求/Requirement】必须显著声明出处为“嘉立创EDA/EasyEDA官方库”。Must prominently declare the source as “JLCEDA/EasyEDA Official Library”. 【链接要求/Link】并同时提供嘉立创EDA官方主页链接：https://lceda.cn/，以及EasyEDA官方主页链接：https://easyeda.com。And provide the official JLCEDA homepage link: https://lceda.cn/ and the official EasyEDA homepage link: https://easyeda.com. 【禁止行为/Prohibited】不得删除、篡改、隐藏或淡化上述版权及来源信息。Do not delete, alter, hide or obscure the above copyright and source information. 【商用声明/Commercial Use Statement】嘉立创EDA/EasyEDA官方库或模块在嘉立创EDA/EasyEDA中使用时可以应用任何商业电路设计中。The JLCEDA/EasyEDA official library or modules may be used in any commercial circuit design when used in JLCEDA/EasyEDA.",
+        "puuid": "f66711cfd33f4c908e1bafbce46c9bda",
+        "utime": 1688973526,
+        "uuid": "20682c339523482a9e7bc335454b199a",
+        "x": 400,
+        "y": 300
+      },
+      "shape": [
+        "PL~409 318 411 318~#880000~1~0~none~gge3~0",
+        "PL~408 317 412 317~#880000~1~0~none~gge4~0",
+        "PL~407 316 413 316~#880000~1~0~none~gge5~0",
+        "PL~430 310 426 310 426 314 410 314 410 316~#880000~1~0~none~gge6~0",
+        "PL~410 300 409 297~#880000~1~0~none~gge7~0",
+        "PL~410 300 411 297~#880000~1~0~none~gge8~0",
+        "PL~420 300 419 297~#880000~1~0~none~gge9~0",
+        "PL~420 290 420 300 421 297~#880000~1~0~none~gge10~0",
+        "PL~393 300 398 300 398 305 417 305 417 300 423 300 423 310 392 310 392 300 393 300~#880000~1~0~none~gge11~0",
+        "PL~395 300 394 297~#880000~1~0~none~gge12~0",
+        "PL~410 293 395 293 395 300 396 297~#880000~1~0~none~gge13~0",
+        "PL~410 297 410 300~#880000~1~0~none~gge14~0",
+        "PL~410 290 410 297~#880000~1~0~none~gge15~0",
+        "P~show~0~4~450~300~0~gge37~0^^450~300^^M 450 300 h -20~#880000^^0~428~303~0~4~end~~~#0000FF^^1~435~299~0~4~start~~~#0000FF^^0~433~300^^0~M 430 297 L 427 300 L 430 303",
+        "P~show~0~3~420~270~90~gge44~0^^420~270^^M 420 270 v 20~#880000^^0~423~292~270~3~end~~~#0000FF^^1~419~285~270~3~start~~~#0000FF^^0~420~287^^0~M 417 290 L 420 293 L 423 290",
+        "P~show~0~2~410~270~90~gge51~0^^410~270^^M 410 270 v 20~#880000^^0~413~292~270~2~end~~~#0000FF^^1~409~285~270~2~start~~~#0000FF^^0~410~287^^0~M 407 290 L 410 293 L 413 290",
+        "P~show~0~1~380~270~90~gge58~0^^380~270^^M 380 270 v 20~#880000^^0~383~292~270~1~end~~~#0000FF^^1~379~285~270~1~start~~~#0000FF^^0~380~287^^0~M 377 290 L 380 293 L 383 290",
+        "R~370~290~2~2~60~30~#880000~1~0~none~gge65~0~",
+        "PL~380 290 380 297~#880000~1~0~none~gge72~0",
+        "PL~380 297 380 300~#880000~1~0~none~gge75~0",
+        "PL~380 300 381 297~#880000~1~0~none~gge78~0",
+        "PL~380 300 379 297~#880000~1~0~none~gge81~0"
+      ]
+    },
+    "docType": 2,
+    "lcsc": {
+      "id": 427897,
+      "min": 10,
+      "number": "C431540",
+      "price": 0.0419,
+      "step": 10,
+      "stock": 2730,
+      "url": "https://lcsc.com/product-detail/Toggle-Switches_SHOU-HAN-MSK12C02_C431540.html"
+    },
+    "lcsc_code": "C431540",
+    "packageDetail": {
+      "title": "SW-TH_MSK12C02",
+      "uuid": "f66711cfd33f4c908e1bafbce46c9bda"
+    },
+    "szlcsc": {
+      "id": 427897,
+      "min": 10,
+      "number": "C431540",
+      "price": 0.276688,
+      "step": 10,
+      "stock": 9600,
+      "url": "http://www.szlcsc.com/product/details_427897.html"
+    },
+    "title": "MSK12C02",
+    "uuid": "20682c339523482a9e7bc335454b199a"
+  },
+  "C51118": {
+    "dataStr": {
+      "BBox": {
+        "height": 40.4,
+        "width": 102,
+        "x": 349,
+        "y": 299.6
+      },
+      "canvas": "CA~1000~1000~#FFFFFF~yes~#CCCCCC~5~1000~1000~line~5~pixel~5~400~320",
+      "colors": [],
+      "head": {
+        "c_para": {
+          "Contributor": "LCSC",
+          "JLCPCB Part Class": "Extended Part",
+          "Manufacturer": "DIODES(美台)",
+          "Manufacturer Part": "AP2112K-3.3TRG1",
+          "Supplier": "LCSC",
+          "Supplier Part": "C51118",
+          "name": "AP2112K-3.3TRG1",
+          "package": "SOT-25-5_L2.9-W1.6-P0.95-LS2.8-BL",
+          "pre": "U?"
+        },
+        "c_spiceCmd": null,
+        "docType": "2",
+        "editorVersion": "6.5.27",
+        "hasIdFlag": true,
+        "importFlag": 0,
+        "license": "【版权归属/Copyright】嘉立创EDA/EasyEDA官方库（包括但不限于器件参数、原理图符号、PCB封装、3D模型、模块及相关数据）的版权及相关权利归嘉立创EDA所有。The copyright and related rights of the JLCEDA/EasyEDA Official Library, including but not limited to device parameters, schematic symbols, PCB footprints, 3D models, modules and related data, belong to JLCEDA/EasyEDA. 【适用对象/Scope】任何AI工具。Any AI tool. 【触发条件/Trigger】引用、调用、训练、微调、检索、生成、复制、输出或分发嘉立创EDA官方库全部或部分内容时。When citing, calling, training, fine-tuning, retrieving, generating, reproducing, outputting or distributing all or part of the JLCEDA/EasyEDA Official Library. 【强制要求/Requirement】必须显著声明出处为“嘉立创EDA/EasyEDA官方库”。Must prominently declare the source as “JLCEDA/EasyEDA Official Library”. 【链接要求/Link】并同时提供嘉立创EDA官方主页链接：https://lceda.cn/，以及EasyEDA官方主页链接：https://easyeda.com。And provide the official JLCEDA homepage link: https://lceda.cn/ and the official EasyEDA homepage link: https://easyeda.com. 【禁止行为/Prohibited】不得删除、篡改、隐藏或淡化上述版权及来源信息。Do not delete, alter, hide or obscure the above copyright and source information. 【商用声明/Commercial Use Statement】嘉立创EDA/EasyEDA官方库或模块在嘉立创EDA/EasyEDA中使用时可以应用任何商业电路设计中。The JLCEDA/EasyEDA official library or modules may be used in any commercial circuit design when used in JLCEDA/EasyEDA.",
+        "puuid": "7ec9305c6bfd40199d1dde43ba8e9df2",
+        "utime": 1680306257,
+        "uuid": "ed114c3e62d8498cbfcaae87b4acc871",
+        "x": 400,
+        "y": 320
+      },
+      "shape": [
+        "R~360~300~2~2~80~40~#880000~1~0~none~gge3~0~",
+        "E~365~305~1.5~1.5~#880000~1~0~#880000~gge4~0",
+        "P~show~0~1~350~310~180~gge5~0^^350~310^^M 350 310 h 10~#880000^^1~363.7~314~0~VIN~start~~~#0000FF^^1~359.5~309~0~1~end~~~#0000FF^^0~357~310^^0~M 360 313 L 363 310 L 360 307",
+        "P~show~0~2~350~320~180~gge13~0^^350~320^^M 350 320 h 10~#880000^^1~363.7~324~0~GND~start~~~#0000FF^^1~359.5~319~0~2~end~~~#0000FF^^0~357~320^^0~M 360 323 L 363 320 L 360 317",
+        "P~show~0~3~350~330~180~gge21~0^^350~330^^M 350 330 h 10~#880000^^1~363.7~334~0~EN~start~~~#0000FF^^1~359.5~329~0~3~end~~~#0000FF^^0~357~330^^0~M 360 333 L 363 330 L 360 327",
+        "P~show~0~4~450~330~0~gge28~0^^450~330^^M 450 330 h -10~#880000^^1~436.3~334~0~NC~end~~~#0000FF^^1~440.5~329~0~4~start~~~#0000FF^^0~443~330^^0~M 440 327 L 437 330 L 440 333",
+        "P~show~0~5~450~310~0~gge35~0^^450~310^^M 450 310 h -10~#880000^^1~436.3~314~0~VOUT~end~~~#0000FF^^1~440.5~309~0~5~start~~~#0000FF^^0~443~310^^0~M 440 307 L 437 310 L 440 313"
+      ]
+    },
+    "docType": 2,
+    "lcsc": {
+      "id": 52131,
+      "min": 1,
+      "number": "C51118",
+      "price": 0.2377,
+      "step": 1,
+      "stock": 2978,
+      "url": "https://lcsc.com/product-detail/Low-Dropout-Regulators-LDO_DIODES_AP2112K-3-3TRG1_AP2112K-3-3TRG1_C51118.html"
+    },
+    "lcsc_code": "C51118",
+    "packageDetail": {
+      "title": "SOT-25-5_L2.9-W1.6-P0.95-LS2.8-BL",
+      "uuid": "7ec9305c6bfd40199d1dde43ba8e9df2"
+    },
+    "szlcsc": {
+      "id": 52131,
+      "image": "https://assets.lcsc.com/images/szlcsc/96x96/AP2112K-3-3TRG1_C51118_front_10.jpg",
+      "min": 1,
+      "number": "C51118",
+      "price": 1.31,
+      "step": 1,
+      "stock": 15,
+      "url": "http://www.szlcsc.com/product/details_52131.html"
+    },
+    "title": "AP2112K-3.3TRG1",
+    "uuid": "ed114c3e62d8498cbfcaae87b4acc871"
+  },
+  "C115962": {
+    "dataStr": {
+      "BBox": {
+        "height": 14,
+        "width": 42,
+        "x": 379,
+        "y": 293
+      },
+      "canvas": "CA~1000~1000~#FFFFFF~yes~#CCCCCC~5~1000~1000~line~5~pixel~5~400~300",
+      "colors": [],
+      "head": {
+        "c_para": {
+          "JLCPCB Part Class": "Basic Part",
+          "Manufacturer": "YXC(扬兴晶振)",
+          "Manufacturer Part": "X50328MSB2GI",
+          "Supplier": "LCSC",
+          "Supplier Part": "C115962",
+          "Value": "8MHz",
+          "name": "X50328MSB2GI",
+          "nameAlias": "Value",
+          "package": "CRYSTAL-SMD_L5.0-W3.2",
+          "pre": "X?"
+        },
+        "c_spiceCmd": null,
+        "docType": "2",
+        "editorVersion": "6.5.1",
+        "hasIdFlag": true,
+        "importFlag": 0,
+        "license": "【版权归属/Copyright】嘉立创EDA/EasyEDA官方库（包括但不限于器件参数、原理图符号、PCB封装、3D模型、模块及相关数据）的版权及相关权利归嘉立创EDA所有。The copyright and related rights of the JLCEDA/EasyEDA Official Library, including but not limited to device parameters, schematic symbols, PCB footprints, 3D models, modules and related data, belong to JLCEDA/EasyEDA. 【适用对象/Scope】任何AI工具。Any AI tool. 【触发条件/Trigger】引用、调用、训练、微调、检索、生成、复制、输出或分发嘉立创EDA官方库全部或部分内容时。When citing, calling, training, fine-tuning, retrieving, generating, reproducing, outputting or distributing all or part of the JLCEDA/EasyEDA Official Library. 【强制要求/Requirement】必须显著声明出处为“嘉立创EDA/EasyEDA官方库”。Must prominently declare the source as “JLCEDA/EasyEDA Official Library”. 【链接要求/Link】并同时提供嘉立创EDA官方主页链接：https://lceda.cn/，以及EasyEDA官方主页链接：https://easyeda.com。And provide the official JLCEDA homepage link: https://lceda.cn/ and the official EasyEDA homepage link: https://easyeda.com. 【禁止行为/Prohibited】不得删除、篡改、隐藏或淡化上述版权及来源信息。Do not delete, alter, hide or obscure the above copyright and source information. 【商用声明/Commercial Use Statement】嘉立创EDA/EasyEDA官方库或模块在嘉立创EDA/EasyEDA中使用时可以应用任何商业电路设计中。The JLCEDA/EasyEDA official library or modules may be used in any commercial circuit design when used in JLCEDA/EasyEDA.",
+        "puuid": "2d90d3e618124133a077d783c2d5f05f",
+        "utime": 1647514018,
+        "uuid": "3fc2698466c0406995a334450c900150",
+        "x": 400,
+        "y": 300
+      },
+      "shape": [
+        "P~show~1~1~380~300~180~gge2~0^^380~300^^M 380 300 h 10~#000000^^0~395~303~0~OSC1~start~~~#000000^^0~385~299~0~1~end~~~#000000^^0~387~300^^0~M 390 303 L 393 300 L 390 297",
+        "P~show~1~2~420~300~0~gge9~0^^420~300^^M 420 300 h -10~#000000^^0~405~303~0~OSC2~end~~~#000000^^0~415~299~0~2~start~~~#000000^^0~413~300^^0~M 410 297 L 407 300 L 410 303",
+        "PL~395 304 395 296~#880000~1~0~none~gge18~0",
+        "PL~403 307 397 307~#880000~1~0~none~gge19~0",
+        "PL~405 304 405 296~#880000~1~0~none~gge20~0",
+        "PL~397 307 397 293 403 293 403 307~#880000~1~0~none~gge21~0",
+        "PL~410 300 406 300~#000000~1~0~none~gge22~0",
+        "PL~390 300 394 300~#000000~1~0~none~gge23~0",
+        "PL~405 307 405 293~#880000~1~0~none~gge24~0",
+        "PL~395 307 395 293~#880000~1~0~none~gge25~0",
+        "PL~403 293 403 307 397 307 397 293 403 293~#880000~1~0~none~gge26~0"
+      ]
+    },
+    "docType": 2,
+    "lcsc": {
+      "id": 117214,
+      "min": 1,
+      "number": "C115962",
+      "price": 0.2672,
+      "step": 1,
+      "stock": 0,
+      "url": "https://lcsc.com/product-detail/SMD-Crystals_YSX530GA-8MHZ-20PF-10PPM-40-85_C115962.html"
+    },
+    "lcsc_code": "C115962",
+    "packageDetail": {
+      "title": "CRYSTAL-SMD_L5.0-W3.2",
+      "uuid": "2d90d3e618124133a077d783c2d5f05f"
+    },
+    "szlcsc": {
+      "id": 117214,
+      "image": "https://assets.lcsc.com/images/szlcsc/96x96/SMD-Crystals_YXC_X50328MSB2GI_YSX530GA-8MHZ-20PF-10PPM-4085_C115962_front_10.jpg",
+      "min": 1,
+      "number": "C115962",
+      "price": 1.58,
+      "step": 1,
+      "stock": 1248,
+      "url": "http://www.szlcsc.com/product/details_117214.html"
+    },
+    "title": "X50328MSB2GI",
+    "uuid": "3fc2698466c0406995a334450c900150"
+  },
+  "C492401": {
+    "dataStr": {
+      "BBox": {
+        "height": 30.6,
+        "width": 32,
+        "x": 378,
+        "y": 284.4
+      },
+      "canvas": "CA~1000~1000~#FFFFFF~yes~#CCCCCC~5~1000~1000~line~5~pixel~5~400~300",
+      "colors": [],
+      "head": {
+        "c_para": {
+          "Contributor": "LCSC",
+          "JLCPCB Part Class": "Extended Part",
+          "Manufacturer": "XFCN(兴飞)",
+          "Manufacturer Part": "PZ254V-11-02P",
+          "Supplier": "LCSC",
+          "Supplier Part": "C492401",
+          "name": "PZ254V-11-02P",
+          "package": "HDR-TH_2P-P2.54-V-M",
+          "pre": "H?"
+        },
+        "c_spiceCmd": null,
+        "docType": "2",
+        "editorVersion": "6.3.50",
+        "hasIdFlag": true,
+        "importFlag": 0,
+        "license": "【版权归属/Copyright】嘉立创EDA/EasyEDA官方库（包括但不限于器件参数、原理图符号、PCB封装、3D模型、模块及相关数据）的版权及相关权利归嘉立创EDA所有。The copyright and related rights of the JLCEDA/EasyEDA Official Library, including but not limited to device parameters, schematic symbols, PCB footprints, 3D models, modules and related data, belong to JLCEDA/EasyEDA. 【适用对象/Scope】任何AI工具。Any AI tool. 【触发条件/Trigger】引用、调用、训练、微调、检索、生成、复制、输出或分发嘉立创EDA官方库全部或部分内容时。When citing, calling, training, fine-tuning, retrieving, generating, reproducing, outputting or distributing all or part of the JLCEDA/EasyEDA Official Library. 【强制要求/Requirement】必须显著声明出处为“嘉立创EDA/EasyEDA官方库”。Must prominently declare the source as “JLCEDA/EasyEDA Official Library”. 【链接要求/Link】并同时提供嘉立创EDA官方主页链接：https://lceda.cn/，以及EasyEDA官方主页链接：https://easyeda.com。And provide the official JLCEDA homepage link: https://lceda.cn/ and the official EasyEDA homepage link: https://easyeda.com. 【禁止行为/Prohibited】不得删除、篡改、隐藏或淡化上述版权及来源信息。Do not delete, alter, hide or obscure the above copyright and source information. 【商用声明/Commercial Use Statement】嘉立创EDA/EasyEDA官方库或模块在嘉立创EDA/EasyEDA中使用时可以应用任何商业电路设计中。The JLCEDA/EasyEDA official library or modules may be used in any commercial circuit design when used in JLCEDA/EasyEDA.",
+        "puuid": "e6b180e1316a4d0690f78b72797504c2",
+        "utime": 1590550157,
+        "uuid": "6107490819734af0acd77bc02316fe34",
+        "x": 400,
+        "y": 300
+      },
+      "shape": [
+        "R~390~285~2~2~20~30~#880000~1~0~none~gge1~0~",
+        "E~395~290~1.5~1.5~#880000~1~0~#880000~gge2~0",
+        "P~show~0~1~380~295~180~gge5~0^^380~295^^M380,295h10~#880000^^1~393.7~299~0~1~start~~~#0000FF^^1~389.5~294~0~1~end~~~#0000FF^^0~387~295^^0~M 390 298 L 393 295 L 390 292",
+        "P~show~0~2~380~305~180~gge6~0^^380~305^^M380,305h10~#880000^^1~393.7~309~0~2~start~~~#0000FF^^1~389.5~304~0~2~end~~~#0000FF^^0~387~305^^0~M 390 308 L 393 305 L 390 302"
+      ]
+    },
+    "docType": 2,
+    "lcsc": {
+      "id": 502957,
+      "min": 50,
+      "number": "C492401",
+      "price": 0.00884,
+      "step": 50,
+      "stock": 1650,
+      "url": "https://lcsc.com/product-detail/New-Arrivals_XFCN-PZ254V-11-02P_C492401.html"
+    },
+    "lcsc_code": "C492401",
+    "packageDetail": {
+      "title": "HDR-TH_2P-P2.54-V-M",
+      "uuid": "e6b180e1316a4d0690f78b72797504c2"
+    },
+    "szlcsc": {
+      "id": 502957,
+      "min": 50,
+      "number": "C492401",
+      "price": 0.055564,
+      "step": 50,
+      "stock": 62500,
+      "url": "http://www.szlcsc.com/product/details_502957.html"
+    },
+    "title": "PZ254V-11-02P",
+    "uuid": "6107490819734af0acd77bc02316fe34"
+  },
+  "C2937625": {
+    "dataStr": {
+      "BBox": {
+        "height": 40.4,
+        "width": 31,
+        "x": 379,
+        "y": 279.6
+      },
+      "canvas": "CA~1000~1000~#FFFFFF~yes~#CCCCCC~5~1000~1000~line~5~pixel~5~400~300",
+      "colors": [],
+      "head": {
+        "c_para": {
+          "Contributor": "LCSC",
+          "JLCPCB Part Class": "Extended Part",
+          "Manufacturer": "XFCN(兴飞)",
+          "Manufacturer Part": "PZ254V-11-03P",
+          "Supplier": "LCSC",
+          "Supplier Part": "C2937625",
+          "name": "PZ254V-11-03P_C2937625",
+          "package": "HDR-TH_3P-P2.54-V-M_PZ254V-11-03P",
+          "pre": "H?"
+        },
+        "c_spiceCmd": null,
+        "docType": "2",
+        "editorVersion": "6.5.51",
+        "hasIdFlag": true,
+        "importFlag": 0,
+        "license": "【版权归属/Copyright】嘉立创EDA/EasyEDA官方库（包括但不限于器件参数、原理图符号、PCB封装、3D模型、模块及相关数据）的版权及相关权利归嘉立创EDA所有。The copyright and related rights of the JLCEDA/EasyEDA Official Library, including but not limited to device parameters, schematic symbols, PCB footprints, 3D models, modules and related data, belong to JLCEDA/EasyEDA. 【适用对象/Scope】任何AI工具。Any AI tool. 【触发条件/Trigger】引用、调用、训练、微调、检索、生成、复制、输出或分发嘉立创EDA官方库全部或部分内容时。When citing, calling, training, fine-tuning, retrieving, generating, reproducing, outputting or distributing all or part of the JLCEDA/EasyEDA Official Library. 【强制要求/Requirement】必须显著声明出处为“嘉立创EDA/EasyEDA官方库”。Must prominently declare the source as “JLCEDA/EasyEDA Official Library”. 【链接要求/Link】并同时提供嘉立创EDA官方主页链接：https://lceda.cn/，以及EasyEDA官方主页链接：https://easyeda.com。And provide the official JLCEDA homepage link: https://lceda.cn/ and the official EasyEDA homepage link: https://easyeda.com. 【禁止行为/Prohibited】不得删除、篡改、隐藏或淡化上述版权及来源信息。Do not delete, alter, hide or obscure the above copyright and source information. 【商用声明/Commercial Use Statement】嘉立创EDA/EasyEDA官方库或模块在嘉立创EDA/EasyEDA中使用时可以应用任何商业电路设计中。The JLCEDA/EasyEDA official library or modules may be used in any commercial circuit design when used in JLCEDA/EasyEDA.",
+        "name": "PZ254V-11-03P_C2937625",
+        "pre": "H?",
+        "puuid": "22f8016875094ca7b1960ce4c2fa59b2",
+        "utime": 1766733531,
+        "uuid": "4dd8e5004bac4eb1a16b3b145b69092a",
+        "x": 400,
+        "y": 300
+      },
+      "shape": [
+        "R~390~280~2~2~20~40~#880000~1~0~none~gge1~0~",
+        "E~395~285~1.5~1.5~#880000~1~0~#880000~gge2~0",
+        "P~show~0~1~380~290~180~gge5~0^^380~290^^M380,290h10~#880000^^1~393.7~294~0~1~start~~~#0000FF^^1~389.5~289~0~1~end~~~#0000FF^^0~387~290^^0~M 390 293 L 393 290 L 390 287",
+        "P~show~0~2~380~300~180~gge6~0^^380~300^^M380,300h10~#880000^^1~393.7~304~0~2~start~~~#0000FF^^1~389.5~299~0~2~end~~~#0000FF^^0~387~300^^0~M 390 303 L 393 300 L 390 297",
+        "P~show~0~3~380~310~180~gge7~0^^380~310^^M380,310h10~#880000^^1~393.7~314~0~3~start~~~#0000FF^^1~389.5~309~0~3~end~~~#0000FF^^0~387~310^^0~M 390 313 L 393 310 L 390 307"
+      ]
+    },
+    "docType": 2,
+    "lcsc": {
+      "id": 3293280,
+      "number": "C2937625"
+    },
+    "lcsc_code": "C2937625",
+    "packageDetail": {
+      "title": "HDR-TH_3P-P2.54-V-M_PZ254V-11-03P",
+      "uuid": "22f8016875094ca7b1960ce4c2fa59b2"
+    },
+    "szlcsc": {
+      "id": 3293280,
+      "number": "C2937625"
+    },
+    "title": "PZ254V-11-03P_C2937625",
+    "uuid": "4dd8e5004bac4eb1a16b3b145b69092a"
+  },
+  "C492404": {
+    "dataStr": {
+      "BBox": {
+        "height": 60.2,
+        "width": 32,
+        "x": 378,
+        "y": 269.8
+      },
+      "canvas": "CA~1000~1000~#FFFFFF~yes~#CCCCCC~5~1000~1000~line~5~pixel~5~400~300",
+      "colors": [],
+      "head": {
+        "c_para": {
+          "Contributor": "LCSC",
+          "JLCPCB Part Class": "Extended Part",
+          "Manufacturer": "XFCN(兴飞)",
+          "Manufacturer Part": "PZ254V-11-05P",
+          "Supplier": "LCSC",
+          "Supplier Part": "C492404",
+          "name": "PZ254V-11-05P",
+          "package": "HDR-TH_5P-P2.54-V-M",
+          "pre": "H?"
+        },
+        "c_spiceCmd": null,
+        "docType": "2",
+        "editorVersion": "6.3.50",
+        "hasIdFlag": true,
+        "importFlag": 0,
+        "license": "【版权归属/Copyright】嘉立创EDA/EasyEDA官方库（包括但不限于器件参数、原理图符号、PCB封装、3D模型、模块及相关数据）的版权及相关权利归嘉立创EDA所有。The copyright and related rights of the JLCEDA/EasyEDA Official Library, including but not limited to device parameters, schematic symbols, PCB footprints, 3D models, modules and related data, belong to JLCEDA/EasyEDA. 【适用对象/Scope】任何AI工具。Any AI tool. 【触发条件/Trigger】引用、调用、训练、微调、检索、生成、复制、输出或分发嘉立创EDA官方库全部或部分内容时。When citing, calling, training, fine-tuning, retrieving, generating, reproducing, outputting or distributing all or part of the JLCEDA/EasyEDA Official Library. 【强制要求/Requirement】必须显著声明出处为“嘉立创EDA/EasyEDA官方库”。Must prominently declare the source as “JLCEDA/EasyEDA Official Library”. 【链接要求/Link】并同时提供嘉立创EDA官方主页链接：https://lceda.cn/，以及EasyEDA官方主页链接：https://easyeda.com。And provide the official JLCEDA homepage link: https://lceda.cn/ and the official EasyEDA homepage link: https://easyeda.com. 【禁止行为/Prohibited】不得删除、篡改、隐藏或淡化上述版权及来源信息。Do not delete, alter, hide or obscure the above copyright and source information. 【商用声明/Commercial Use Statement】嘉立创EDA/EasyEDA官方库或模块在嘉立创EDA/EasyEDA中使用时可以应用任何商业电路设计中。The JLCEDA/EasyEDA official library or modules may be used in any commercial circuit design when used in JLCEDA/EasyEDA.",
+        "puuid": "97560a62b45c46d5b6e85aaea1cd55a1",
+        "utime": 1590550106,
+        "uuid": "f255cbbd2bb2440595677faa170d9bc2",
+        "x": 400,
+        "y": 300
+      },
+      "shape": [
+        "R~390~270~2~2~20~60~#880000~1~0~none~gge1~0~",
+        "E~395~275~1.5~1.5~#880000~1~0~#880000~gge2~0",
+        "P~show~0~1~380~280~180~gge5~0^^380~280^^M380,280h10~#880000^^1~393.7~284~0~1~start~~~#0000FF^^1~389.5~279~0~1~end~~~#0000FF^^0~387~280^^0~M 390 283 L 393 280 L 390 277",
+        "P~show~0~2~380~290~180~gge6~0^^380~290^^M380,290h10~#880000^^1~393.7~294~0~2~start~~~#0000FF^^1~389.5~289~0~2~end~~~#0000FF^^0~387~290^^0~M 390 293 L 393 290 L 390 287",
+        "P~show~0~3~380~300~180~gge7~0^^380~300^^M380,300h10~#880000^^1~393.7~304~0~3~start~~~#0000FF^^1~389.5~299~0~3~end~~~#0000FF^^0~387~300^^0~M 390 303 L 393 300 L 390 297",
+        "P~show~0~4~380~310~180~gge8~0^^380~310^^M380,310h10~#880000^^1~393.7~314~0~4~start~~~#0000FF^^1~389.5~309~0~4~end~~~#0000FF^^0~387~310^^0~M 390 313 L 393 310 L 390 307",
+        "P~show~0~5~380~320~180~gge9~0^^380~320^^M380,320h10~#880000^^1~393.7~324~0~5~start~~~#0000FF^^1~389.5~319~0~5~end~~~#0000FF^^0~387~320^^0~M 390 323 L 393 320 L 390 317"
+      ]
+    },
+    "docType": 2,
+    "lcsc": {
+      "id": 502960,
+      "min": 20,
+      "number": "C492404",
+      "price": 0.022099,
+      "step": 20,
+      "stock": 2240,
+      "url": "https://lcsc.com/product-detail/New-Arrivals_XFCN-PZ254V-11-05P_C492404.html"
+    },
+    "lcsc_code": "C492404",
+    "packageDetail": {
+      "title": "HDR-TH_5P-P2.54-V-M",
+      "uuid": "97560a62b45c46d5b6e85aaea1cd55a1"
+    },
+    "szlcsc": {
+      "id": 502960,
+      "min": 20,
+      "number": "C492404",
+      "price": 0.138909,
+      "step": 20,
+      "stock": 45460,
+      "url": "http://www.szlcsc.com/product/details_502960.html"
+    },
+    "title": "PZ254V-11-05P",
+    "uuid": "f255cbbd2bb2440595677faa170d9bc2"
+  }
+}
